@@ -2,10 +2,10 @@
 int main()
 
 {
-    printf("Programming: %s\n", "A");
-    printf("Drawing: %s\n", "B+");
-    printf("Mechanics: %s\n", "B+");
-    printf("Math: %s\n", "B");
-    printf("GPS: %.1f\n", 3.5);
+    printf("%-13s: %s\n", "Programming", "A");
+    printf("%-13s: %s\n", "Drawing", "B+");
+    printf("%-13s: %s\n", "Mechanics", "B+");
+    printf("%-13s: %s\n", "Math", "B");
+    printf("%-13s: %.1f\n", "GPS", 3.5);
     return 0;
 }
