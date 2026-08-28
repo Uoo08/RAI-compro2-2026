@@ -17,14 +17,14 @@ int main()
         min[i] = num[i];
     }
 
-    for(int i = 0; i < 8-1; i++){
+    for(int i = 0; i < 7; i++){
         if(min[i]<min[i+1]){
             temp1 = min[i+1];
             min[i+1] = min[i];
             min[i] = temp1;
         }
     }
-    for(int i = 0; i < 8-1; i++){
+    for(int i = 0; i < 7; i++){
         if(num[i]>num[i+1]){
             temp2 = num[i+1];
             num[i+1] = num[i];

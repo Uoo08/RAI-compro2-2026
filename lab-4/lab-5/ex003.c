@@ -14,7 +14,7 @@ int main()
 
     printf("Total marks: %d\n", sum[4]);
 
-    for(int i = 0; i < 5-1; i++){
+    for(int i = 0; i < 4; i++){
         if(mark[i]>mark[i+1]){
             temp = mark[i+1];
             mark[i+1] = mark[i];
